@@ -1,6 +1,6 @@
 # Changelog
 
-## Version 2.0.0 (2026111200)
+## Version 2.0.0 (2026120200)
 
 - Support Moodle 5.0–5.3 and update the accordion and carousel for Bootstrap 5. Use buttons for carousel slide indicators.
 - Expand the CI matrix to cover Moodle 5.0–5.3 with MariaDB and PostgreSQL.
