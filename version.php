@@ -29,7 +29,7 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$plugin->version      = 2026111200;
+$plugin->version      = 2026120200;
 $plugin->requires     = 2025041400;
 $plugin->component    = 'block_faq_list';
 $plugin->maturity     = MATURITY_STABLE;

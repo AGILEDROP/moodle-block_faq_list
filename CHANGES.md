@@ -4,6 +4,8 @@
 
 - Support Moodle 5.0–5.3 and update the accordion and carousel for Bootstrap 5. Use buttons for carousel slide indicators.
 - Expand the CI matrix to cover Moodle 5.0–5.3 with MariaDB and PostgreSQL.
+- Add Composer-based installation support.
+- Update installation instructions for Moodle's public web root structure.
 
 This release includes the fixes listed under 1.2.1. The title translation upgrade note also applies when upgrading directly to 2.0.0.
 
